@@ -2,14 +2,14 @@
   "id": "./",
   "name": "Crystal Lift — 2-Day Compound Companion",
   "short_name": "Crystal Lift",
-  "description": "Gym workout companion for Crystal's 2-Day Compound Workout Routine — track sets, reps, weights, rest timers, double progression, and weekly fractional volume.",
+  "description": "Offline gym companion for Crystal's 2-Day Compound Workout Routine.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
-  "background_color": "#080D12",
-  "theme_color": "#080D12",
+  "background_color": "#070C11",
+  "theme_color": "#070C11",
   "categories": ["fitness", "health", "lifestyle"],
   "icons": [
     {
